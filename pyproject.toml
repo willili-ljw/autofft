@@ -1,0 +1,22 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "autofft"
+version = "0.1.0"
+description = "Package to automatically convert digitized radio signals to spectra and plot them."
+readme = "README.md"
+requires-python = ">=3.9"
+
+authors = [
+  {name = "William Li"}
+]
+
+dependencies = [
+  "numpy", 
+  "matplotlib"
+]
+
+[tool.setuptools.packages.find]
+where = ["."]
